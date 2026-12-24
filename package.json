@@ -1,0 +1,14 @@
+{
+  "name": "memory-feedback-scheduler",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "build": "node build.mjs && node --check server.mjs && node --check src/main.compiled.js && node --check src/algorithms.js && node --check src/scheduler.js",
+    "preview": "node server.mjs"
+  },
+  "dependencies": {
+    "@babel/standalone": "^7.29.14"
+  }
+}
